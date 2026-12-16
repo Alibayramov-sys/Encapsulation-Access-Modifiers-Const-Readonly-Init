@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "Encapsulation Access Modifiers Const Readonly Init/1.0.0": {
+        "runtime": {
+          "Encapsulation Access Modifiers Const Readonly Init.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Encapsulation Access Modifiers Const Readonly Init/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
