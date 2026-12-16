@@ -1,0 +1,17 @@
+C:\Users\bayra\source\repos\Encapsulation Access Modifiers Const Readonly Init\Task2 Calculation\bin\Debug\net10.0\Task2 Calculation.exe
+C:\Users\bayra\source\repos\Encapsulation Access Modifiers Const Readonly Init\Task2 Calculation\bin\Debug\net10.0\Task2 Calculation.deps.json
+C:\Users\bayra\source\repos\Encapsulation Access Modifiers Const Readonly Init\Task2 Calculation\bin\Debug\net10.0\Task2 Calculation.runtimeconfig.json
+C:\Users\bayra\source\repos\Encapsulation Access Modifiers Const Readonly Init\Task2 Calculation\bin\Debug\net10.0\Task2 Calculation.runtimeconfig.dev.json
+C:\Users\bayra\source\repos\Encapsulation Access Modifiers Const Readonly Init\Task2 Calculation\bin\Debug\net10.0\Task2 Calculation.dll
+C:\Users\bayra\source\repos\Encapsulation Access Modifiers Const Readonly Init\Task2 Calculation\bin\Debug\net10.0\Task2 Calculation.pdb
+C:\Users\bayra\source\repos\Encapsulation Access Modifiers Const Readonly Init\Task2 Calculation\obj\Debug\net10.0\Task2 Calculation.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\bayra\source\repos\Encapsulation Access Modifiers Const Readonly Init\Task2 Calculation\obj\Debug\net10.0\Task2 Calculation.AssemblyInfoInputs.cache
+C:\Users\bayra\source\repos\Encapsulation Access Modifiers Const Readonly Init\Task2 Calculation\obj\Debug\net10.0\Task2 Calculation.AssemblyInfo.cs
+C:\Users\bayra\source\repos\Encapsulation Access Modifiers Const Readonly Init\Task2 Calculation\obj\Debug\net10.0\Task2 Calculation.csproj.CoreCompileInputs.cache
+C:\Users\bayra\source\repos\Encapsulation Access Modifiers Const Readonly Init\Task2 Calculation\obj\Debug\net10.0\Task2 Calculation.sourcelink.json
+C:\Users\bayra\source\repos\Encapsulation Access Modifiers Const Readonly Init\Task2 Calculation\obj\Debug\net10.0\Task2 Calculation.dll
+C:\Users\bayra\source\repos\Encapsulation Access Modifiers Const Readonly Init\Task2 Calculation\obj\Debug\net10.0\refint\Task2 Calculation.dll
+C:\Users\bayra\source\repos\Encapsulation Access Modifiers Const Readonly Init\Task2 Calculation\obj\Debug\net10.0\Task2 Calculation.pdb
+C:\Users\bayra\source\repos\Encapsulation Access Modifiers Const Readonly Init\Task2 Calculation\obj\Debug\net10.0\Task2 Calculation.genruntimeconfig.cache
+C:\Users\bayra\source\repos\Encapsulation Access Modifiers Const Readonly Init\Task2 Calculation\obj\Debug\net10.0\ref\Task2 Calculation.dll
+C:\Users\bayra\source\repos\Encapsulation Access Modifiers Const Readonly Init\Task2 Calculation\obj\Debug\net10.0\Task2 Ca.67F257F0.Up2Date

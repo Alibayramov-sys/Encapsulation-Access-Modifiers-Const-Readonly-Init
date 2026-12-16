@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Encapsulation Access Modifiers Const Readonly Init")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+de2709c5f22599d47bb390ea683223dc77b48092")]
 [assembly: System.Reflection.AssemblyProductAttribute("Encapsulation Access Modifiers Const Readonly Init")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Encapsulation Access Modifiers Const Readonly Init")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
