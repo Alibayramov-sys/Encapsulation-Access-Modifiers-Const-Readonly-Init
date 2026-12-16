@@ -1,0 +1,17 @@
+C:\Users\bayra\source\repos\Encapsulation Access Modifiers Const Readonly Init\Task3 User\bin\Debug\net10.0\Task3 User.exe
+C:\Users\bayra\source\repos\Encapsulation Access Modifiers Const Readonly Init\Task3 User\bin\Debug\net10.0\Task3 User.deps.json
+C:\Users\bayra\source\repos\Encapsulation Access Modifiers Const Readonly Init\Task3 User\bin\Debug\net10.0\Task3 User.runtimeconfig.json
+C:\Users\bayra\source\repos\Encapsulation Access Modifiers Const Readonly Init\Task3 User\bin\Debug\net10.0\Task3 User.runtimeconfig.dev.json
+C:\Users\bayra\source\repos\Encapsulation Access Modifiers Const Readonly Init\Task3 User\bin\Debug\net10.0\Task3 User.dll
+C:\Users\bayra\source\repos\Encapsulation Access Modifiers Const Readonly Init\Task3 User\bin\Debug\net10.0\Task3 User.pdb
+C:\Users\bayra\source\repos\Encapsulation Access Modifiers Const Readonly Init\Task3 User\obj\Debug\net10.0\Task3 User.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\bayra\source\repos\Encapsulation Access Modifiers Const Readonly Init\Task3 User\obj\Debug\net10.0\Task3 User.AssemblyInfoInputs.cache
+C:\Users\bayra\source\repos\Encapsulation Access Modifiers Const Readonly Init\Task3 User\obj\Debug\net10.0\Task3 User.AssemblyInfo.cs
+C:\Users\bayra\source\repos\Encapsulation Access Modifiers Const Readonly Init\Task3 User\obj\Debug\net10.0\Task3 User.csproj.CoreCompileInputs.cache
+C:\Users\bayra\source\repos\Encapsulation Access Modifiers Const Readonly Init\Task3 User\obj\Debug\net10.0\Task3 User.sourcelink.json
+C:\Users\bayra\source\repos\Encapsulation Access Modifiers Const Readonly Init\Task3 User\obj\Debug\net10.0\Task3 User.dll
+C:\Users\bayra\source\repos\Encapsulation Access Modifiers Const Readonly Init\Task3 User\obj\Debug\net10.0\refint\Task3 User.dll
+C:\Users\bayra\source\repos\Encapsulation Access Modifiers Const Readonly Init\Task3 User\obj\Debug\net10.0\Task3 User.pdb
+C:\Users\bayra\source\repos\Encapsulation Access Modifiers Const Readonly Init\Task3 User\obj\Debug\net10.0\Task3 User.genruntimeconfig.cache
+C:\Users\bayra\source\repos\Encapsulation Access Modifiers Const Readonly Init\Task3 User\obj\Debug\net10.0\ref\Task3 User.dll
+C:\Users\bayra\source\repos\Encapsulation Access Modifiers Const Readonly Init\Task3 User\obj\Debug\net10.0\Task3 User.csproj.Up2Date
